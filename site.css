@@ -1,0 +1,7 @@
+body { background:#f4f7fb; }
+.campus-nav { background:#123b68; }
+.hero { background:linear-gradient(120deg,#174d83,#246aa6); color:white; }
+.feature-card,.stat-card,.form-card { background:white; border-radius:1rem; padding:1.25rem; box-shadow:0 3px 16px rgba(20,50,80,.08); height:100%; }
+.stat-card { display:flex; justify-content:space-between; align-items:center; font-weight:600; }
+.stat-card strong { font-size:1.5rem; }
+.form-card { max-width:600px; margin:1rem auto; }
